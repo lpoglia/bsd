@@ -1,5 +1,5 @@
 {
-  "execucoes": 39,
+  "execucoes": 40,
   "lotes_incorporados": [
     "lote_1.csv",
     "lote_2.csv"
@@ -433,6 +433,17 @@
       "gatilho": "schedule",
       "github_run_id": "46828210206",
       "concluido_em": "2026-12-02T06:55:52+00:00"
+    },
+    {
+      "cycle_id": "ciclo_40",
+      "data_version": "v2",
+      "lote_novo": null,
+      "decisao": "MANTIDO",
+      "vencedor_ciclo": "RandomForestRegressor",
+      "modelo_vigente": "ciclo_2__RandomForestRegressor",
+      "gatilho": "schedule",
+      "github_run_id": "47097142806",
+      "concluido_em": "2026-12-03T11:36:11+00:00"
     }
   ]
 }
