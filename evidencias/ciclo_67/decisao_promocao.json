@@ -1,0 +1,24 @@
+{
+  "cycle_id": "ciclo_67",
+  "data_version": "v2",
+  "data_hora": "2026-12-22T02:41:46+00:00",
+  "desafiante": {
+    "algoritmo": "RandomForestRegressor",
+    "run_id": "76e7e93c5eb54282914e3e2e0c24f05b",
+    "val_mae": 51.6238462061175
+  },
+  "vigente_anterior": {
+    "modelo_id": "ciclo_2__RandomForestRegressor",
+    "val_mae_no_ciclo": 51.62384620611748
+  },
+  "decisao": "MANTIDO",
+  "motivo": "Melhoria de 0.0000 < limiar 0.5 (vigente=51.6238, desafiante=51.6238).",
+  "melhoria": 0.0,
+  "run_id_decisao": "d1979a14a89e45cda3b999230c3c3b28",
+  "manifesto_vigente": "ciclo_2__RandomForestRegressor",
+  "metricas_vigente_anterior": {
+    "mae": 51.62384620611748,
+    "rmse": 79.4654469588072,
+    "r2": 0.8811594451945987
+  }
+}
