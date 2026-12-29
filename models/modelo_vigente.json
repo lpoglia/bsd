@@ -45,10 +45,10 @@
   "sha256_modelo": "eb91dcffc12c5d66b8d427b49324bf46a98ff952c4c52da349dcb029f0f2d70d",
   "promovido_em": "2026-11-12T02:17:39+00:00",
   "ultima_avaliacao": {
-    "cycle_id": "ciclo_81",
+    "cycle_id": "ciclo_82",
     "data_version": "v2",
     "decisao": "MANTIDO",
-    "data_hora": "2026-12-29T03:43:59+00:00"
+    "data_hora": "2026-12-29T17:16:08+00:00"
   },
   "historico_decisoes": [
     {
@@ -1505,6 +1505,24 @@
       "motivo": "Melhoria de 0.0000 < limiar 0.5 (vigente=51.6238, desafiante=51.6238).",
       "melhoria": 0.0,
       "run_id_decisao": "ac7511f6520442798b012ca3be151626"
+    },
+    {
+      "cycle_id": "ciclo_82",
+      "data_version": "v2",
+      "data_hora": "2026-12-29T17:16:08+00:00",
+      "desafiante": {
+        "algoritmo": "RandomForestRegressor",
+        "run_id": "c9a9a4d938b64bb2b15554bd02930fd0",
+        "val_mae": 51.623846206117484
+      },
+      "vigente_anterior": {
+        "modelo_id": "ciclo_2__RandomForestRegressor",
+        "val_mae_no_ciclo": 51.623846206117484
+      },
+      "decisao": "MANTIDO",
+      "motivo": "Melhoria de -0.0000 < limiar 0.5 (vigente=51.6238, desafiante=51.6238).",
+      "melhoria": -1.4210854715202004e-14,
+      "run_id_decisao": "038e0d4b64614d56acc5a774e54ff0a8"
     }
   ]
 }
